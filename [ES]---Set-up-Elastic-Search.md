@@ -20,3 +20,8 @@ Follow the steps about retrieving enrollment token to verification code
 
 
 
+## View online portal:
+
+Log in to this page to view: https://cloud.elastic.co/home
+
+
