@@ -4,3 +4,10 @@ Resources: [Elastic Documentation](https://www.elastic.co/webinars/getting-start
 
 1. Download Elastic Search
 2. Download Kibana: [here](https://www.elastic.co/downloads/kibana). This is a data visualization tool
+3. Make sure to have a Java JDK installed.
+4. Unzip the elastic search file, go to the `bin` folder, and run `./elasticsearch.bat`
+
+This will return something like this:
+![image](https://github.com/truongductri01/general-tutorials/assets/58579187/6fb609a5-5330-4b63-a1e5-c359437dbdbf)
+
+
