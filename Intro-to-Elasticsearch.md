@@ -14,6 +14,9 @@
     - Geospatial data analysis and visualization
     - Business Analytics
 
+More over, not only Elastic Search can enable searching algorithm, it can even create a summary (analysis) of your document
+> This could be good for my personal application
+
 ## How does ES work?
 
 1. Raw data will flow into ES from various sources.
