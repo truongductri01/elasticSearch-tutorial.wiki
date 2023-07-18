@@ -26,5 +26,27 @@ And that is the beginnings of elastic search
 <img src="https://github.com/truongductri01/elasticSearch-tutorial/assets/58579187/a274dba3-d2b0-42a5-a858-23294034f247" width="25%"/>
 
 
+The process of running elastic search creating a node. And the instances of Lucene managed by that node are called shards. Node is like the UI for conducting the query while shards maintain the data and are scalable units
+
+### Potential problems
+
+1. Physical machine running out of resources: Maintaining a huge amount of Lucene instances can affect the server since they will all consume the resources of the center.
+2. If the server got shut down or down for some reasons, nothing can be conducted, not the search or documents write. We need prepare for this and allow it to happen without affecting the functionality of the application.
+
+These can be solved by distributing the shards into multiple servers. `but how can we still keeping track of where the data is for searching?`.
+
+When one server goes down, there are still some data to search for and places to add new data in. `this mean the new data might fall into categories not optimized for searching and the data returned might not be sufficient!`
+
+We do not want the node (server) to works individually. We want to allow them to communicate with each other. 
+
+`Cluster` is a way of grouping the nodes and allowing them to communicate with each other.
+
+If we just search on the nodes that are up, we will just get partial result, we want a complete one, we can backup the offline shard with a shard in another node.
+
+<img src="https://github.com/truongductri01/elasticSearch-tutorial/assets/58579187/ad18cf23-6455-466f-bdff-0aaf2d2c231d" width="50%"/>
+
+Replicas of the shards are store on the different nodes (the rule is enforced to make sure no replica stay in the same node as the primary shard). The information about the shards and replicas can be stored in the cluster state. 
+
+<img src="https://github.com/truongductri01/elasticSearch-tutorial/assets/58579187/3aba55ac-d833-4bfd-b59c-b6b6a477be5f" width="50%"/>
 
 
