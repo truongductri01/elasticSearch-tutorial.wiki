@@ -1,0 +1,15 @@
+In the previous tutorial, we set an `in_stock` value of the product with id 100 to 3 manually. Now that we want to decrease its value by 1 automatically regardless of the current value.
+
+We can achieve this with <strong>scripted updates</strong>
+
+Here is the script:
+```
+POST /<index_name>/_update/<doc_id>
+{
+  "script": {
+    "source": "ctx._source.in_stock--"
+  }
+}
+```
+
+`ctx` is a variable stand for context. `_source` will return the data of the document and `--` will decrease the value of the attribute listed
