@@ -49,4 +49,14 @@ Replicas of the shards are store on the different nodes (the rule is enforced to
 
 <img src="https://github.com/truongductri01/elasticSearch-tutorial/assets/58579187/3aba55ac-d833-4bfd-b59c-b6b6a477be5f" width="50%"/>
 
+When the primary shard is off, the replica will be promoted into becoming the primary shard
+
+<img src="https://github.com/truongductri01/elasticSearch-tutorial/assets/58579187/4c926978-e012-4e4a-9f60-f34d1de525a1" width="50%"/>
+
+This require a good transport layer allowing the nodes to communicate with each other to immediately know when some of the nodes are down.
+
+`so we have to keep replicating data among all replicas? will this slow down the data?`
+
+We can create new group of shards to store a completely new dataset. The details about which data is being stored by which shard will again be stored in the cluster state
+
 
