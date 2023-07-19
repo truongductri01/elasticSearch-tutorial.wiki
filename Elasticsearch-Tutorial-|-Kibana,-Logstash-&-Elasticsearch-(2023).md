@@ -1,4 +1,5 @@
-Resources: [here](https://www.youtube.com/watch?v=6-Oim72yrtM)
+Elastic Search Documentation: [documentation](https://www.elastic.co/guide/en/elasticsearch/reference/current/elasticsearch-intro.html)
+Tutorial Videos: [here](https://www.youtube.com/watch?v=6-Oim72yrtM)
 
 
 
