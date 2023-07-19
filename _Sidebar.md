@@ -3,4 +3,11 @@
         * [Basic Artchitect](https://github.com/truongductri01/general-tutorials/wiki/Understanding-the-Basic-Architecture)
         * [Sharding](https://github.com/truongductri01/elasticSearch-tutorial/wiki/Sharding)
     * [2. Set up Elasticsearch](https://github.com/truongductri01/general-tutorials/wiki/%5BES%5D---Set-up-Elastic-Search)
+
+
+Managing Documents
+  - [Creating & Deleting indicies and update doments](https://github.com/truongductri01/elasticSearch-tutorial/wiki/Managing-Documents)
+  - [Scripted Updates](https://github.com/truongductri01/elasticSearch-tutorial/wiki/Scripted-updates)
+  - [Upserts](https://github.com/truongductri01/elasticSearch-tutorial/wiki/Upserts)
+  - [Replacing Documents](https://github.com/truongductri01/elasticSearch-tutorial/wiki/Replacing-Documents)
         
