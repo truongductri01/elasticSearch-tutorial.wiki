@@ -1,0 +1,1 @@
+We can update / delete multiple document in one query. It is similar to scripted updates with just some more syntax to update.
