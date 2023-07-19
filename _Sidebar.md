@@ -11,3 +11,5 @@ Managing Documents
   - [Upserts](https://github.com/truongductri01/elasticSearch-tutorial/wiki/Upserts)
   - [Replacing Documents](https://github.com/truongductri01/elasticSearch-tutorial/wiki/Replacing-Documents)
         
+
+Questions: [here](https://github.com/truongductri01/elasticSearch-tutorial/wiki/Questions)
