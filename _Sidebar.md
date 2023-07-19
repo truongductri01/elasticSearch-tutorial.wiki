@@ -10,6 +10,8 @@ Managing Documents
   - [Scripted Updates](https://github.com/truongductri01/elasticSearch-tutorial/wiki/Scripted-updates)
   - [Upserts](https://github.com/truongductri01/elasticSearch-tutorial/wiki/Upserts)
   - [Replacing Documents](https://github.com/truongductri01/elasticSearch-tutorial/wiki/Replacing-Documents)
+  - [Routing](https://github.com/truongductri01/elasticSearch-tutorial/wiki/Understand-Routing): a way to quickly locate documents / shards
+  - 
         
 
 Questions: [here](https://github.com/truongductri01/elasticSearch-tutorial/wiki/Questions)
