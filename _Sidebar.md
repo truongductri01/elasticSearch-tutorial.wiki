@@ -12,7 +12,7 @@ Managing Documents
   - [Replacing Documents](https://github.com/truongductri01/elasticSearch-tutorial/wiki/Replacing-Documents)
   - [Routing](https://github.com/truongductri01/elasticSearch-tutorial/wiki/Understand-Routing): a way to quickly locate documents / shards
   - [Optimistic concurrency control](https://github.com/truongductri01/elasticSearch-tutorial/wiki/Optimistic-concurrency-control)
-  - []
+  - There is also options to updating the documents in bulk (multiple at once)
         
 
 Questions: [here](https://github.com/truongductri01/elasticSearch-tutorial/wiki/Questions)
