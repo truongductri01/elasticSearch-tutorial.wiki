@@ -20,6 +20,14 @@ Mapping & Analysis
   - [Inverted Indicies](https://github.com/truongductri01/elasticSearch-tutorial/wiki/Inverted-Indicies)
   - There is more to learn. To be continue
 
+
+Searching for Data
+  - [Intro to Searching](https://github.com/truongductri01/elasticSearch-tutorial/wiki/Intro-to-Searching)
+  - [Term Level Queries](https://github.com/truongductri01/elasticSearch-tutorial/wiki/Term-Level-Queries)
+
+
+
+
 Questions: [here](https://github.com/truongductri01/elasticSearch-tutorial/wiki/Questions)
 
 Summary: [summary](https://github.com/truongductri01/elasticSearch-tutorial/wiki/Summary)
