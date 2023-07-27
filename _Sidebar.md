@@ -17,6 +17,7 @@ Managing Documents
 
 Mapping & Analysis
   - [Intro to Analysis](https://github.com/truongductri01/elasticSearch-tutorial/wiki/Intro-to-analysis)
+  - [Inverted Indicies](https://github.com/truongductri01/elasticSearch-tutorial/wiki/Inverted-Indicies)
 
 Questions: [here](https://github.com/truongductri01/elasticSearch-tutorial/wiki/Questions)
 
