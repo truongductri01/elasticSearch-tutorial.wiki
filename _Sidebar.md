@@ -25,6 +25,8 @@ Searching for Data
   - [Intro to Searching](https://github.com/truongductri01/elasticSearch-tutorial/wiki/Intro-to-Searching)
   - [Term Level Queries](https://github.com/truongductri01/elasticSearch-tutorial/wiki/Term-Level-Queries)
   - [Intro to Fulltext Search](https://github.com/truongductri01/elasticSearch-tutorial/wiki/Intro-to-Fulltext-Search)
+  - [Search on multiple fields](https://github.com/truongductri01/elasticSearch-tutorial/wiki/Search-on-Multiple-fields/_edit)
+  - We can search for phrases. This means that we will only accept the document if the terms appear to be adjacent to each other and are in a specific order. Inverted indices will keep track of not only which document has a specific terms but also the indices of those terms.
 
 
 
