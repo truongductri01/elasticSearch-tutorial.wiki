@@ -24,6 +24,7 @@ Mapping & Analysis
 Searching for Data
   - [Intro to Searching](https://github.com/truongductri01/elasticSearch-tutorial/wiki/Intro-to-Searching)
   - [Term Level Queries](https://github.com/truongductri01/elasticSearch-tutorial/wiki/Term-Level-Queries)
+  - [Intro to Fulltext Search](https://github.com/truongductri01/elasticSearch-tutorial/wiki/Intro-to-Fulltext-Search)
 
 
 
